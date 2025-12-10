@@ -1,0 +1,5 @@
+{
+  "name": "Tongji Parking Brain",
+  "description": "Mesoscopic parking demand prediction and analysis software for Tongji University Jiading Campus using React and simulated LSTM logic.",
+  "requestFramePermissions": []
+}
